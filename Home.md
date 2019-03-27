@@ -1,4 +1,4 @@
-# PID Tuning of Mahindra-
+# PID Tuning of Prius-
 ## Basic Steps-
 * Record the throttle vs car velocity response and convert the bag file into a .csv
 * Open Matlab. Import this data by typing the command-
